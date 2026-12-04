@@ -1,5 +1,5 @@
 {
- "key": "80ad5892",
+ "key": "4fb17e30",
  "stars": 23,
  "contributions": 370,
  "repos": 9,
@@ -205,7 +205,14 @@
    "topics": [
     "client",
     "telegram",
-    "telegram-fix"
+    "telegram-fix",
+    "clients",
+    "desktop-app",
+    "grammers",
+    "macos",
+    "mtproto",
+    "react",
+    "rust"
    ]
   }
  ],
@@ -220,7 +227,14 @@
    "topics": [
     "client",
     "telegram",
-    "telegram-fix"
+    "telegram-fix",
+    "clients",
+    "desktop-app",
+    "grammers",
+    "macos",
+    "mtproto",
+    "react",
+    "rust"
    ]
   },
   {
