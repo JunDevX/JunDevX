@@ -1,7 +1,7 @@
 {
   "version": 1,
   "login": "JunDevX",
-  "seed": "#4285F4",
+  "seed": "#9B9D5E",
   "seedFromAvatar": true,
   "scheme": "tonalSpot",
   "motion": true,
@@ -27,7 +27,7 @@
     "chips": [
       {
         "icon": "location_on",
-        "label": "Earth"
+        "label": "Russia"
       },
       {
         "icon": "code",
@@ -59,8 +59,8 @@
         "title": "Main",
         "items": [
           {
-            "icon": "brand:rust",
-            "label": "Rust"
+            "icon": "brand:typescript",
+            "label": "TypeScript"
           },
           {
             "icon": "brand:react",
@@ -69,14 +69,6 @@
           {
             "icon": "brand:python",
             "label": "Python"
-          },
-          {
-            "icon": "brand:dotnet",
-            "label": "C#"
-          },
-          {
-            "icon": "brand:android",
-            "label": "Android"
           }
         ]
       },
@@ -97,7 +89,12 @@
   },
   "projects": {
     "source": "pinned",
-    "repos": [],
+    "repos": [
+      "MacGram",
+      "CubeHavoc",
+      "GTab",
+      "page-copy"
+    ],
     "overrides": {},
     "empty": "No description yet.",
     "fork": "Fork"
@@ -123,11 +120,15 @@
     "items": [
       {
         "icon": "brand:telegram",
-        "url": "https://t.me/jundevx"
+        "url": "https://t.me/"
       },
       {
-        "icon": "brand:github",
-        "url": "https://github.com/AlbeePython"
+        "icon": "brand:discord",
+        "url": "https://discord.com/"
+      },
+      {
+        "icon": "brand:x",
+        "url": "https://x.com/"
       }
     ],
     "variant": "chip",
@@ -139,19 +140,13 @@
       {
         "icon": "language",
         "label": "My website",
-        "url": "https://jundevx.github.io/",
+        "url": "https://example.com",
         "style": "filled"
       },
       {
         "icon": "book_2",
         "label": "All repositories",
-        "url": "https://github.com/JunDevX?tab=repositories",
-        "style": "tonal"
-      },
-      {
-        "icon": "add_business",
-        "label": "Comapny",
-        "url": "https://zaplcorp.ru",
+        "url": "",
         "style": "tonal"
       }
     ]
