@@ -1,0 +1,350 @@
+{
+ "key": "80ad5892",
+ "stars": 23,
+ "contributions": 370,
+ "repos": 9,
+ "followers": 8,
+ "languages": [
+  [
+   "C#",
+   258006
+  ],
+  [
+   "TypeScript",
+   255394
+  ],
+  [
+   "CSS",
+   113515
+  ],
+  [
+   "HTML",
+   110975
+  ],
+  [
+   "Rust",
+   90387
+  ],
+  [
+   "JavaScript",
+   29960
+  ],
+  [
+   "Python",
+   6048
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 1,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 21,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 18,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 20,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 6,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 18,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 4,
+    "today": true
+   },
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 7
+ },
+ "pins": [
+  {
+   "name": "CubeHavoc",
+   "url": "https://github.com/JunDevX/CubeHavoc",
+   "text": "Game in C# on solo developement!",
+   "fork": false,
+   "stars": 3,
+   "language": "C#",
+   "topics": [
+    "game",
+    "game-2d",
+    "game-engine",
+    "game-of-life",
+    "game-server",
+    "gamedev"
+   ]
+  },
+  {
+   "name": "DreePer",
+   "url": "https://github.com/ZAPL-corp/DreePer",
+   "text": "Listen your love music, in a fast client!",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "cargo",
+    "cargo-make",
+    "music",
+    "music-library",
+    "music-player",
+    "rust",
+    "rust-cli"
+   ]
+  },
+  {
+   "name": "ZAPL-Ai",
+   "url": "https://github.com/ZAPL-corp/ZAPL-Ai",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": [
+    "ai",
+    "zapl",
+    "zapl-ai",
+    "fastapi"
+   ]
+  },
+  {
+   "name": "MacGram",
+   "url": "https://github.com/JunDevX/MacGram",
+   "text": "Telegram PC Client in a Rust, with MacOS Intrerface",
+   "fork": false,
+   "stars": 9,
+   "language": "TypeScript",
+   "topics": [
+    "client",
+    "telegram",
+    "telegram-fix"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "MacGram",
+   "url": "https://github.com/JunDevX/MacGram",
+   "text": "Telegram PC Client in a Rust, with MacOS Intrerface",
+   "fork": false,
+   "stars": 9,
+   "language": "TypeScript",
+   "topics": [
+    "client",
+    "telegram",
+    "telegram-fix"
+   ]
+  },
+  {
+   "name": "CubeHavoc",
+   "url": "https://github.com/JunDevX/CubeHavoc",
+   "text": "Game in C# on solo developement!",
+   "fork": false,
+   "stars": 3,
+   "language": "C#",
+   "topics": [
+    "game",
+    "game-2d",
+    "game-engine",
+    "game-of-life",
+    "game-server",
+    "gamedev"
+   ]
+  },
+  {
+   "name": "page-copy",
+   "url": "https://github.com/JunDevX/page-copy",
+   "text": "A DeepSeek v4 / v4.1 tool/skill for replicating a web page from a reference URL",
+   "fork": false,
+   "stars": 2,
+   "language": "HTML",
+   "topics": [
+    "ai",
+    "deepseek",
+    "skill"
+   ]
+  },
+  {
+   "name": "GTab",
+   "url": "https://github.com/JunDevX/GTab",
+   "text": "Style your new tab according to Google guidelines",
+   "fork": false,
+   "stars": 2,
+   "language": "JavaScript",
+   "topics": [
+    "ai",
+    "google",
+    "material-design",
+    "material-design-3",
+    "material-ui",
+    "material-you",
+    "material3",
+    "style"
+   ]
+  },
+  {
+   "name": "Aternos-Online-24-7",
+   "url": "https://github.com/JunDevX/Aternos-Online-24-7",
+   "text": "Script to connect a 24/7 bot to your Aternos server",
+   "fork": false,
+   "stars": 2,
+   "language": "Python",
+   "topics": [
+    "aternos",
+    "aternos-247",
+    "aternos-afk-bot",
+    "aternos-api",
+    "aternos-bot",
+    "aternos-server",
+    "minecraft",
+    "minecraft-modded-server",
+    "minecraft-serverside",
+    "nodejs"
+   ]
+  },
+  {
+   "name": "Web2App",
+   "url": "https://github.com/JunDevX/Web2App",
+   "text": "W2A - Программа на C# для конвертации WEB страниц в нативное приложение!",
+   "fork": false,
+   "stars": 2,
+   "language": "C#",
+   "topics": [
+    "csharp",
+    "desktop-application",
+    "web2app",
+    "webview2",
+    "wpf"
+   ]
+  },
+  {
+   "name": "JunDevX",
+   "url": "https://github.com/JunDevX/JunDevX",
+   "text": "My profile information",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": [
+    "ci",
+    "github-action"
+   ]
+  },
+  {
+   "name": "jundevx.github.io",
+   "url": "https://github.com/JunDevX/jundevx.github.io",
+   "text": "My pesonality page in hosting github.io!",
+   "fork": false,
+   "stars": 1,
+   "language": "HTML",
+   "topics": [
+    "github",
+    "github-actions",
+    "github-api",
+    "github-config",
+    "github-pages",
+    "github-profile",
+    "page",
+    "pagerank",
+    "pages",
+    "pagespeed"
+   ]
+  },
+  {
+   "name": "MinecraftDiscordBot",
+   "url": "https://github.com/JunDevX/MinecraftDiscordBot",
+   "text": "A Node.js script that launches a custom-configured Discord bot for a Minecraft server (including Aternos).",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  }
+ ]
+}

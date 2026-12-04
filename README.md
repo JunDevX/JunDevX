@@ -8,9 +8,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/JunDevX/MacGram"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-macgram-dark.svg"><img src="assets/project-macgram-light.svg" width="49%" alt="MacGram"></picture></a>&nbsp;<a href="https://github.com/JunDevX/CubeHavoc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-cubehavoc-dark.svg"><img src="assets/project-cubehavoc-light.svg" width="49%" alt="CubeHavoc"></picture></a>
+<a href="https://github.com/JunDevX/CubeHavoc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-cubehavoc-dark.svg"><img src="assets/project-cubehavoc-light.svg" width="49%" alt="CubeHavoc"></picture></a>&nbsp;<a href="https://github.com/ZAPL-corp/DreePer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-dreeper-dark.svg"><img src="assets/project-dreeper-light.svg" width="49%" alt="DreePer"></picture></a>
 
-<a href="https://github.com/JunDevX/GTab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-gtab-dark.svg"><img src="assets/project-gtab-light.svg" width="49%" alt="GTab"></picture></a>&nbsp;<a href="https://github.com/JunDevX/page-copy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-page-copy-dark.svg"><img src="assets/project-page-copy-light.svg" width="49%" alt="page-copy"></picture></a>
+<a href="https://github.com/ZAPL-corp/ZAPL-Ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-zapl-ai-dark.svg"><img src="assets/project-zapl-ai-light.svg" width="49%" alt="ZAPL-Ai"></picture></a>&nbsp;<a href="https://github.com/JunDevX/MacGram"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-macgram-dark.svg"><img src="assets/project-macgram-light.svg" width="49%" alt="MacGram"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
