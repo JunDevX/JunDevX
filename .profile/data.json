@@ -1,29 +1,29 @@
 {
- "key": "ff9677f1",
+ "key": "3fa608e2",
  "stars": 23,
- "contributions": 370,
+ "contributions": 382,
  "repos": 9,
  "followers": 8,
  "languages": [
+  [
+   "TypeScript",
+   304875
+  ],
   [
    "C#",
    258006
   ],
   [
-   "TypeScript",
-   255394
+   "CSS",
+   136618
   ],
   [
-   "CSS",
-   113515
+   "Rust",
+   116318
   ],
   [
    "HTML",
    110975
-  ],
-  [
-   "Rust",
-   90387
   ],
   [
    "JavaScript",
@@ -141,14 +141,14 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 12,
     "day": 5,
     "today": true
    }
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 7
  },
  "pins": [
