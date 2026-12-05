@@ -1,7 +1,7 @@
 {
- "key": "3fa608e2",
+ "key": "3e7bcff6",
  "stars": 23,
- "contributions": 382,
+ "contributions": 355,
  "repos": 9,
  "followers": 8,
  "languages": [
@@ -19,7 +19,7 @@
   ],
   [
    "Rust",
-   116318
+   118680
   ],
   [
    "HTML",
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 6,
+    "c": 5,
     "day": 29,
     "today": false
    },
@@ -141,7 +141,7 @@
     "today": false
    },
    {
-    "c": 12,
+    "c": 16,
     "day": 5,
     "today": true
    }
