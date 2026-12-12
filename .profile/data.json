@@ -1,8 +1,8 @@
 {
- "key": "148dda30",
- "stars": 23,
- "contributions": 388,
- "repos": 9,
+ "key": "4a9fdf45",
+ "stars": 24,
+ "contributions": 414,
+ "repos": 10,
  "followers": 8,
  "languages": [
   [
@@ -12,6 +12,10 @@
   [
    "C#",
    258006
+  ],
+  [
+   "C++",
+   139586
   ],
   [
    "CSS",
@@ -28,10 +32,6 @@
   [
    "JavaScript",
    29960
-  ],
-  [
-   "Python",
-   6048
   ]
  ],
  "days": [
@@ -136,65 +136,22 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 18,
     "day": 11,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 8,
+    "day": 12,
+    "today": true
+   }
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 3,
   "longest": 7
  },
  "pins": [
-  {
-   "name": "CubeHavoc",
-   "url": "https://github.com/JunDevX/CubeHavoc",
-   "text": "Game in C# on solo developement!",
-   "fork": false,
-   "stars": 3,
-   "language": "C#",
-   "topics": [
-    "game",
-    "game-2d",
-    "game-engine",
-    "game-of-life",
-    "game-server",
-    "gamedev"
-   ]
-  },
-  {
-   "name": "DreePer",
-   "url": "https://github.com/ZAPL-corp/DreePer",
-   "text": "Listen your love music, in a fast client!",
-   "fork": false,
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": [
-    "cargo",
-    "cargo-make",
-    "music",
-    "music-library",
-    "music-player",
-    "rust",
-    "rust-cli"
-   ]
-  },
-  {
-   "name": "ZAPL-Ai",
-   "url": "https://github.com/ZAPL-corp/ZAPL-Ai",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": [
-    "ai",
-    "zapl",
-    "zapl-ai",
-    "fastapi"
-   ]
-  },
   {
    "name": "MacGram",
    "url": "https://github.com/JunDevX/MacGram",
@@ -213,6 +170,20 @@
     "mtproto",
     "react",
     "rust"
+   ]
+  },
+  {
+   "name": "CachyInterface",
+   "url": "https://github.com/JunDevX/CachyInterface",
+   "text": "A unified, fast, and type-safe interface for caching abstraction and management in modern applications.",
+   "fork": false,
+   "stars": 1,
+   "language": "C++",
+   "topics": [
+    "cachy",
+    "cachyos",
+    "os",
+    "insterface"
    ]
   }
  ],
@@ -317,6 +288,20 @@
     "web2app",
     "webview2",
     "wpf"
+   ]
+  },
+  {
+   "name": "CachyInterface",
+   "url": "https://github.com/JunDevX/CachyInterface",
+   "text": "A unified, fast, and type-safe interface for caching abstraction and management in modern applications.",
+   "fork": false,
+   "stars": 1,
+   "language": "C++",
+   "topics": [
+    "cachy",
+    "cachyos",
+    "os",
+    "insterface"
    ]
   },
   {
