@@ -1,9 +1,9 @@
 {
- "key": "dcdbbfdb",
- "stars": 24,
- "contributions": 442,
+ "key": "d955fc4d",
+ "stars": 33,
+ "contributions": 449,
  "repos": 10,
- "followers": 8,
+ "followers": 9,
  "languages": [
   [
    "TypeScript",
@@ -111,11 +111,15 @@
   ],
   [
    {
-    "c": 3,
+    "c": 10,
     "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -133,7 +137,7 @@
    "url": "https://github.com/JunDevX/MacGram",
    "text": "Telegram PC Client in a Rust, with MacOS Intrerface",
    "fork": false,
-   "stars": 9,
+   "stars": 10,
    "language": "TypeScript",
    "topics": [
     "client",
@@ -153,7 +157,7 @@
    "url": "https://github.com/JunDevX/CachyInterface",
    "text": "A unified, fast, and type-safe interface for caching abstraction and management in modern applications.",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "C++",
    "topics": [
     "cachy",
@@ -169,7 +173,7 @@
    "url": "https://github.com/JunDevX/MacGram",
    "text": "Telegram PC Client in a Rust, with MacOS Intrerface",
    "fork": false,
-   "stars": 9,
+   "stars": 10,
    "language": "TypeScript",
    "topics": [
     "client",
@@ -189,7 +193,7 @@
    "url": "https://github.com/JunDevX/CubeHavoc",
    "text": "Game in C# on solo developement!",
    "fork": false,
-   "stars": 3,
+   "stars": 4,
    "language": "C#",
    "topics": [
     "game",
@@ -205,7 +209,7 @@
    "url": "https://github.com/JunDevX/page-copy",
    "text": "A DeepSeek v4 / v4.1 tool/skill for replicating a web page from a reference URL",
    "fork": false,
-   "stars": 2,
+   "stars": 3,
    "language": "HTML",
    "topics": [
     "ai",
@@ -218,7 +222,7 @@
    "url": "https://github.com/JunDevX/GTab",
    "text": "Style your new tab according to Google guidelines",
    "fork": false,
-   "stars": 2,
+   "stars": 3,
    "language": "JavaScript",
    "topics": [
     "ai",
@@ -230,6 +234,76 @@
     "material3",
     "style"
    ]
+  },
+  {
+   "name": "Web2App",
+   "url": "https://github.com/JunDevX/Web2App",
+   "text": "W2A - Программа на C# для конвертации WEB страниц в нативное приложение!",
+   "fork": false,
+   "stars": 3,
+   "language": "C#",
+   "topics": [
+    "csharp",
+    "desktop-application",
+    "web2app",
+    "webview2",
+    "wpf"
+   ]
+  },
+  {
+   "name": "CachyInterface",
+   "url": "https://github.com/JunDevX/CachyInterface",
+   "text": "A unified, fast, and type-safe interface for caching abstraction and management in modern applications.",
+   "fork": false,
+   "stars": 2,
+   "language": "C++",
+   "topics": [
+    "cachy",
+    "cachyos",
+    "os",
+    "insterface"
+   ]
+  },
+  {
+   "name": "JunDevX",
+   "url": "https://github.com/JunDevX/JunDevX",
+   "text": "My profile information",
+   "fork": false,
+   "stars": 2,
+   "language": null,
+   "topics": [
+    "ci",
+    "github-action"
+   ]
+  },
+  {
+   "name": "jundevx.github.io",
+   "url": "https://github.com/JunDevX/jundevx.github.io",
+   "text": "My pesonality page in hosting github.io!",
+   "fork": false,
+   "stars": 2,
+   "language": "HTML",
+   "topics": [
+    "github",
+    "github-actions",
+    "github-api",
+    "github-config",
+    "github-pages",
+    "github-profile",
+    "page",
+    "pagerank",
+    "pages",
+    "pagespeed"
+   ]
+  },
+  {
+   "name": "MinecraftDiscordBot",
+   "url": "https://github.com/JunDevX/MinecraftDiscordBot",
+   "text": "A Node.js script that launches a custom-configured Discord bot for a Minecraft server (including Aternos).",
+   "fork": false,
+   "stars": 2,
+   "language": "JavaScript",
+   "topics": []
   },
   {
    "name": "Aternos-Online-24-7",
@@ -250,76 +324,6 @@
     "minecraft-serverside",
     "nodejs"
    ]
-  },
-  {
-   "name": "Web2App",
-   "url": "https://github.com/JunDevX/Web2App",
-   "text": "W2A - Программа на C# для конвертации WEB страниц в нативное приложение!",
-   "fork": false,
-   "stars": 2,
-   "language": "C#",
-   "topics": [
-    "csharp",
-    "desktop-application",
-    "web2app",
-    "webview2",
-    "wpf"
-   ]
-  },
-  {
-   "name": "CachyInterface",
-   "url": "https://github.com/JunDevX/CachyInterface",
-   "text": "A unified, fast, and type-safe interface for caching abstraction and management in modern applications.",
-   "fork": false,
-   "stars": 1,
-   "language": "C++",
-   "topics": [
-    "cachy",
-    "cachyos",
-    "os",
-    "insterface"
-   ]
-  },
-  {
-   "name": "JunDevX",
-   "url": "https://github.com/JunDevX/JunDevX",
-   "text": "My profile information",
-   "fork": false,
-   "stars": 1,
-   "language": null,
-   "topics": [
-    "ci",
-    "github-action"
-   ]
-  },
-  {
-   "name": "jundevx.github.io",
-   "url": "https://github.com/JunDevX/jundevx.github.io",
-   "text": "My pesonality page in hosting github.io!",
-   "fork": false,
-   "stars": 1,
-   "language": "HTML",
-   "topics": [
-    "github",
-    "github-actions",
-    "github-api",
-    "github-config",
-    "github-pages",
-    "github-profile",
-    "page",
-    "pagerank",
-    "pages",
-    "pagespeed"
-   ]
-  },
-  {
-   "name": "MinecraftDiscordBot",
-   "url": "https://github.com/JunDevX/MinecraftDiscordBot",
-   "text": "A Node.js script that launches a custom-configured Discord bot for a Minecraft server (including Aternos).",
-   "fork": false,
-   "stars": 1,
-   "language": "JavaScript",
-   "topics": []
   }
  ]
 }
