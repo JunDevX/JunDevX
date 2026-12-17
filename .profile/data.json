@@ -1,8 +1,8 @@
 {
- "key": "4540c73",
+ "key": "9d664128",
  "stars": 33,
- "contributions": 449,
- "repos": 10,
+ "contributions": 432,
+ "repos": 11,
  "followers": 9,
  "languages": [
   [
@@ -19,19 +19,19 @@
   ],
   [
    "CSS",
-   136618
+   169018
   ],
   [
    "Rust",
-   118680
+   167510
   ],
   [
    "HTML",
-   110975
+   124519
   ],
   [
    "JavaScript",
-   29960
+   93109
   ]
  ],
  "days": [
@@ -74,12 +74,12 @@
   ],
   [
    {
-    "c": 17,
+    "c": 8,
     "day": 6,
     "today": false
    },
    {
-    "c": 7,
+    "c": 4,
     "day": 7,
     "today": false
    },
@@ -94,7 +94,7 @@
     "today": false
    },
    {
-    "c": 7,
+    "c": 0,
     "day": 10,
     "today": false
    },
@@ -104,7 +104,7 @@
     "today": false
    },
    {
-    "c": 33,
+    "c": 29,
     "day": 12,
     "today": false
    }
@@ -131,7 +131,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 6,
     "day": 17,
     "today": true
    },
@@ -140,7 +140,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 7
  },
  "pins": [
@@ -335,6 +335,21 @@
     "minecraft-modded-server",
     "minecraft-serverside",
     "nodejs"
+   ]
+  },
+  {
+   "name": "CSCLIENT",
+   "url": "https://github.com/JunDevX/CSCLIENT",
+   "text": "Client for installation CS:GO 2014 version build from Steam servers",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "counter",
+    "csgo",
+    "csgo-legacy",
+    "go",
+    "strike"
    ]
   }
  ]
