@@ -1,8 +1,8 @@
 {
- "key": "8b531e25",
+ "key": "99a69bb6",
  "stars": 33,
- "contributions": 437,
- "repos": 13,
+ "contributions": 429,
+ "repos": 11,
  "followers": 9,
  "languages": [
   [
@@ -19,19 +19,19 @@
   ],
   [
    "CSS",
-   169018
+   136618
   ],
   [
    "Rust",
-   167510
+   118680
   ],
   [
    "HTML",
-   124519
+   110975
   ],
   [
    "JavaScript",
-   93109
+   29960
   ]
  ],
  "days": [
@@ -94,7 +94,7 @@
     "today": false
    },
    {
-    "c": 7,
+    "c": 0,
     "day": 17,
     "today": false
    },
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 4,
+    "c": 3,
     "day": 20,
     "today": true
    },
@@ -322,15 +322,6 @@
    ]
   },
   {
-   "name": "GlobalGame",
-   "url": "https://github.com/JunDevX/GlobalGame",
-   "text": "Game of client GlobalClient",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
    "name": "GlobalClient",
    "url": "https://github.com/JunDevX/GlobalClient",
    "text": "Counter Strike 1.6 Client with CS:GO Interface",
@@ -338,21 +329,6 @@
    "stars": 0,
    "language": null,
    "topics": []
-  },
-  {
-   "name": "CSCLIENT",
-   "url": "https://github.com/JunDevX/CSCLIENT",
-   "text": "Client for installation CS:GO 2014 version build from Steam servers",
-   "fork": false,
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": [
-    "counter",
-    "csgo",
-    "csgo-legacy",
-    "go",
-    "strike"
-   ]
   }
  ]
 }
