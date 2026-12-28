@@ -1,17 +1,13 @@
 {
- "key": "882882e3",
- "stars": 33,
- "contributions": 434,
- "repos": 11,
+ "key": "fa41f90b",
+ "stars": 31,
+ "contributions": 408,
+ "repos": 10,
  "followers": 9,
  "languages": [
   [
    "TypeScript",
    304875
-  ],
-  [
-   "C++",
-   285635
   ],
   [
    "C#",
@@ -32,6 +28,10 @@
   [
    "JavaScript",
    29960
+  ],
+  [
+   "Python",
+   6048
   ]
  ],
  "days": [
@@ -151,20 +151,6 @@
     "react",
     "rust"
    ]
-  },
-  {
-   "name": "CachyInterface",
-   "url": "https://github.com/JunDevX/CachyInterface",
-   "text": "A unified, fast, and type-safe interface for caching abstraction and management in modern applications.",
-   "fork": false,
-   "stars": 2,
-   "language": "C++",
-   "topics": [
-    "cachy",
-    "cachyos",
-    "os",
-    "insterface"
-   ]
   }
  ],
  "all": [
@@ -248,20 +234,6 @@
     "web2app",
     "webview2",
     "wpf"
-   ]
-  },
-  {
-   "name": "CachyInterface",
-   "url": "https://github.com/JunDevX/CachyInterface",
-   "text": "A unified, fast, and type-safe interface for caching abstraction and management in modern applications.",
-   "fork": false,
-   "stars": 2,
-   "language": "C++",
-   "topics": [
-    "cachy",
-    "cachyos",
-    "os",
-    "insterface"
    ]
   },
   {
