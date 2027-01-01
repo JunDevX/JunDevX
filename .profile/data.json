@@ -1,6 +1,6 @@
 {
- "key": "b704b0af",
- "stars": 33,
+ "key": "c02912ad",
+ "stars": 34,
  "contributions": 440,
  "repos": 10,
  "followers": 9,
@@ -238,6 +238,26 @@
    ]
   },
   {
+   "name": "Aternos-Online-24-7",
+   "url": "https://github.com/JunDevX/Aternos-Online-24-7",
+   "text": "Script to connect a 24/7 bot to your Aternos server",
+   "fork": false,
+   "stars": 3,
+   "language": "Python",
+   "topics": [
+    "aternos",
+    "aternos-247",
+    "aternos-afk-bot",
+    "aternos-api",
+    "aternos-bot",
+    "aternos-server",
+    "minecraft",
+    "minecraft-modded-server",
+    "minecraft-serverside",
+    "nodejs"
+   ]
+  },
+  {
    "name": "Web2App",
    "url": "https://github.com/JunDevX/Web2App",
    "text": "W2A - Программа на C# для конвертации WEB страниц в нативное приложение!",
@@ -301,26 +321,6 @@
    "stars": 2,
    "language": "JavaScript",
    "topics": []
-  },
-  {
-   "name": "Aternos-Online-24-7",
-   "url": "https://github.com/JunDevX/Aternos-Online-24-7",
-   "text": "Script to connect a 24/7 bot to your Aternos server",
-   "fork": false,
-   "stars": 2,
-   "language": "Python",
-   "topics": [
-    "aternos",
-    "aternos-247",
-    "aternos-afk-bot",
-    "aternos-api",
-    "aternos-bot",
-    "aternos-server",
-    "minecraft",
-    "minecraft-modded-server",
-    "minecraft-serverside",
-    "nodejs"
-   ]
   }
  ]
 }
